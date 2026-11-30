@@ -14,3 +14,7 @@ Choose the consuming project's renderer. A web-based app can use the supplied we
 No USDZ conversion, Swift runtime adapter or Apple device benchmark is included in this release. GLB remains the canonical runtime asset and Blender the editable source.
 
 Primary reference: [Apple: loading entities from a file](https://developer.apple.com/documentation/realitykit/loading-entities-from-a-file).
+
+### Opening windows
+
+Seven independent window fractions are now available. Preserve the slider hierarchy and apply parent-local translations from saved rests; see [WINDOWS.md](../WINDOWS.md) and the renderer-neutral Kotlin reference.

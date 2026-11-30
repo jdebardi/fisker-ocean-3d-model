@@ -1,19 +1,19 @@
 {
-  "release": "3.0.0",
+  "release": "3.1.0",
   "runtime_contract": "2.0",
-  "date": "2026-11-25",
-  "geometry_source": "Completed internal 2.3.3 development geometry; GLB BIN chunks unchanged.",
+  "date": "2026-11-30",
+  "geometry_source": "v3.0.0 with independent window panes, clean front/rear glazing and fixed framing",
   "checks": {
-    "npm_ci": "Passed using package-lock.json.",
-    "npm_build": "Passed.",
-    "npm_test": "Passed: version metadata, required bindings/parentage, documentation links and release files.",
-    "gltf_validator": "Both variants: 0 errors, 0 warnings.",
-    "generic_llm_audit": "No vendor-specific filenames or references in distributed project text.",
-    "asset_continuity": "GLB geometry/texture binary chunks identical to completed development asset.",
-    "browser_http": "Auto-load, file picker for standard/lite, presets and opening controls exercised.",
-    "file_url": "Direct file:// navigation blocked by automation policy; startup branch code-reviewed only.",
-    "kotlin": "Reference sources copied; Kotlin compiler not available for a new execution in this release preparation.",
-    "other_platforms": "Guidance supplied; native engine adapters and target hardware not tested."
+    "npm_build": "Passed",
+    "npm_test": "Passed including 101 intermediate positions per pane in both GLBs.",
+    "gltf_validator": "Both variants: 0 errors, 0 warnings",
+    "browser_http": "Standard/lite models; closed, partial and open panes; all doors/hatch open with lowered panes; California Mode; standalone GLB file picker exercised",
+    "file_url": "Not exercised in browser automation; retained file:// startup branch",
+    "kotlin": "New renderer-independent controller and smoke test supplied; compiler unavailable in this environment",
+    "target_hardware": "Not benchmarked on Orange Pi / ROCK boards or native engines",
+    "regressions": "Both variants pass mirror recess/rim/backing tests; body-integrated lamp continuity/convexity; three-seat bench; badge mounting; lamp rays; handles and wheel width.",
+    "window_cavities": "Both variants: seven panes sampled at 101 fractions; glazing stays in aperture bounds and reaches zero rendered area fully open. Reported mixed positions and opened panels checked visually.",
+    "showcase": "Re-recorded 30.0 seconds, H.264 MP4 at 1280x720; inspected keyframes including both window cycles, handle close-up, solar roof and Great White ending."
   },
-  "publication": "Local preparation only; no repository update, tag or release created."
+  "publication": "Prepared for v3.1.0 GitHub publication; final release result is recorded by GitHub Actions."
 }

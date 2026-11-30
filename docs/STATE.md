@@ -19,10 +19,11 @@ The following is an engine-independent state surface. It is descriptive, not a n
 | Four door openings | Four fractions 0..1 | Hinge_Door_FL/FR/RL/RR |
 | Hatch opening | Fraction 0..1 | Hinge_Tailgate |
 | Sunroof opening | Fraction 0..1 | Slide_Sunroof_Front lift then slide; rear stays fixed |
+| Seven window openings | Seven fractions 0..1 | `windows.panes` in model-contract.json; independent parent-local translations plus Window_Stow morph weight |
 | Handles extended | Fraction 0..1 | Four Slide_Handle_* pivots; 0 retracted, 1 extended |
 | Solar power intensity | Fraction 0..1 | Application generates shared roof colour texture; use real watts/calibration if available |
 | Solar gradient endpoints | Two colours or a whole texture field | Shared Mat_SolarCells/Mat_SolarPower texture, original whole-roof UV0 |
 
-VehicleTwinController handles driving, wheels, paint, lamps and optional beam material updates. VehicleOpeningController handles openings and handles. Solar texture creation, cameras, bloom, telemetry transport and UI are renderer/application responsibilities. Scene sink methods consume already-converted **linear** colours and **radian** rotations from the controllers; do not convert those a second time.
+VehicleTwinController handles driving, wheels, paint, lamps and optional beam material updates. VehicleOpeningController handles doors, hatch, roof and handles. VehicleWindowController handles all seven lowering panes. Solar texture creation, cameras, bloom, telemetry transport and UI are renderer/application responsibilities. Scene sink methods consume already-converted **linear** colours and **radian** rotations from the controllers; do not convert those a second time.
 
 The preview speed slider uses km/h and divides by 3.6. Its driving demo synthesises values. Neither is a connection to the car. A lock-state boolean may drive handles 0/1, but keep the presentation mapping explicit: this viewer does not lock or unlock a vehicle.

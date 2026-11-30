@@ -18,3 +18,7 @@ The preview's debug state, camera presets, panels and simulation loop are exampl
 The web renderer and binding logic can run inside a desktop web container. Keep assets local, use the wrapper's supported local-resource URL scheme, and connect application state through its normal bridge. Desktop access to native files or vehicle data is not provided by the GLB or viewer. Verify GPU acceleration, lifecycle, path handling and attribution packaging on each OS. No Electron/Tauri app shell is supplied.
 
 Primary reference: [Three.js GLTFLoader documentation](https://threejs.org/docs/#GLTFLoader), [Three.js colour management](https://threejs.org/manual/en/color-management.html). Pin the installed Three.js version; the supplied preview uses 0.187.0.
+
+### Opening windows
+
+Seven independent window fractions are now available. Preserve the slider hierarchy and apply parent-local translations from saved rests; see [WINDOWS.md](../WINDOWS.md) and the renderer-neutral Kotlin reference.

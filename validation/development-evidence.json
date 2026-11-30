@@ -64,5 +64,6 @@
     ],
     "rear_handles_forward_m": 0.184,
     "verification": "Both GLBs: fixed windscreen under all door rotations; quarter panes invariant at 25/68 degrees; no fixed main-side-window fragments; complete frame ancestry; rear door profile and forward handle position. Existing regression checks pass."
-  }
+  },
+  "historical_note": "Inherited v2.3.3 checks; see release-checks.json and tests/windows.mjs for the current v3.1.0 changes."
 }

@@ -11,3 +11,7 @@ Qt Quick 3D RuntimeLoader supports glTF 2.0 and GLB. Name-query APIs depend on Q
 This release does not include a Qt application or board benchmark. The same GLB can be used on desktop and embedded Qt only when the selected Qt build, graphics backend and importer support the required features.
 
 Primary reference: [Qt RuntimeLoader documentation](https://doc.qt.io/qt-6/qml-qtquick3d-assetutils-runtimeloader.html).
+
+### Opening windows
+
+Seven independent window fractions are now available. Preserve the slider hierarchy and apply parent-local translations from saved rests; see [WINDOWS.md](../WINDOWS.md) and the renderer-neutral Kotlin reference.

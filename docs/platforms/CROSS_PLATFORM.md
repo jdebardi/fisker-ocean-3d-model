@@ -13,3 +13,7 @@ Keep the framework state bridge separate from the renderer implementation. Pass 
 Use the same fixed-glass, complete window-frame, paint isolation, lamp material-region, shared roof texture and rest-transform rules as every other platform. A wrapper that only exposes whole-model rotation is insufficient: it must expose named node transforms, material-instance updates, textures and descendant visibility, or supply a native adapter that does.
 
 React web with React Three Fiber is covered by [WEB.md](WEB.md); React Native has different rendering/runtime requirements. This release contains no drop-in Flutter widget, React Native native module or benchmark for either framework. Pin and check the selected wrapper's own documentation, then run the full acceptance matrix on each OS.
+
+### Opening windows
+
+Seven independent window fractions are now available. Preserve the slider hierarchy and apply parent-local translations from saved rests; see [WINDOWS.md](../WINDOWS.md) and the renderer-neutral Kotlin reference.

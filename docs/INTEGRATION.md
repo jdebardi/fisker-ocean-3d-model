@@ -1,6 +1,6 @@
 # Integrating the model into any project
 
-Release **3.0.0** uses **glTF 2.0** and the project's **runtime contract 2.0**. Start from the named hierarchy in `../model-contract.json`. The browser reference is `../preview/src/main.js`; the two renderer-independent Kotlin controllers are in `../runtime/kotlin/`.
+Release **3.1.0** uses **glTF 2.0** and the project's **runtime contract 2.0**. Start from the named hierarchy in `../model-contract.json`. The browser reference is `../preview/src/main.js`; the two renderer-independent Kotlin controllers are in `../runtime/kotlin/`.
 
 ## 1. Choose and preserve an import path
 
@@ -56,7 +56,7 @@ Read [OPENINGS_AND_SOLAR.md](OPENINGS_AND_SOLAR.md) and the JSON `openings`/`han
 - Sunroof: `Slide_Sunroof_Front`, lifts +0.060m Y during the first 18%, then slides +0.922m Z. The rear roof stays fixed.
 - Handles: `Slide_Handle_FL/FR/RL/RR`, local X, -0.035m left / +0.035m right fully extended. The supplied controller drives all four with one extension fraction; an application may drive the four named pivots separately if its signals require that.
 
-The corrected rear shut lines lie in the black C-pillars, with forward rear handles and lower edges following the arch. `Glass_Windscreen` and `Glass_Quarter_L/R` are fixed under VehicleYaw. `Frame_Door_*`, windows, mirrors and handles follow their corresponding doors. Hatch glass, branding, spoiler, centre brake lamp and inner taillight portions follow the hatch. Do not reparent these when importing or animating.
+The corrected rear shut lines lie in the black C-pillars, with forward rear handles and lower edges following the arch. `Glass_Windscreen` is fixed under VehicleYaw. `Glass_Quarter_L/R` lower independently under body-mounted sliders. `Frame_Door_*`, windows, mirrors and handles follow their corresponding doors. Hatch glass, branding, spoiler, centre brake lamp and inner taillight portions follow the hatch. Do not reparent these when importing or animating.
 
 The limits and travel are illustrative poses, not factory actuator calibration. Use measured position telemetry where available; an ajar boolean can choose closed/open but does not encode a measured angle. The cabin is intentionally simplified.
 
@@ -77,3 +77,7 @@ Create/destroy GPU resources on the renderer's required thread. Pause when hidde
 ## 9. Completion
 
 Run the destination framework's build/tests and [VALIDATION.md](VALIDATION.md) acceptance checks. Preserve the credits in the app's attribution surface. Report actual device/driver measurements separately from desktop/browser verification. Read the platform guides for renderer-specific import/axis/material considerations; they are integration guidance, not tested complete apps for every engine.
+
+## Window extension
+
+See [WINDOWS.md](WINDOWS.md) for the seven independent window sliders, ownership and rest-relative motion. The windscreen stays fixed. The rear quarter panes no longer have a direct VehicleYaw parent: each is under its own body-mounted slider. Door sashes remain on the door hinges. Hatch glass follows its hatch through a separate lowering slider. The new controls are additive to contract 2.0; existing door, roof, handle, solar, wheel and lighting bindings remain unchanged.

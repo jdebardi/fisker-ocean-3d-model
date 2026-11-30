@@ -12,3 +12,7 @@ Inspect the actual application first: Views/Compose, Flutter, React Native or a 
 The original target was an Android dashboard on Orange Pi 5 Pro and a board described by its owner as ROCK 5C Pro. These devices are not benchmarked by this release. [ANDROID_HARDWARE.md](ANDROID_HARDWARE.md) gives environment/ABI/driver checks and starting rendering settings; confirm the actual board and installed Android image. Start with a small OpenGL ES viewport and lightweight geometry, then profile. Other Android phones/tablets/boards also require their own measurements.
 
 Primary references: [Filament gltfio](https://google.github.io/filament/dup/gltfio.html), [official Android ModelViewer](https://github.com/google/filament/blob/main/android/filament-utils-android/src/main/java/com/google/android/filament/utils/ModelViewer.kt).
+
+### Opening windows
+
+Seven independent window fractions are now available. Preserve the slider hierarchy and apply parent-local translations from saved rests; see [WINDOWS.md](../WINDOWS.md) and the renderer-neutral Kotlin reference.

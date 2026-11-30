@@ -13,3 +13,7 @@ Unreal supports glTF/GLB import, but a successful static-mesh import is not suff
 The release includes no Unreal plugin, Blueprint asset or verified runtime adapter. Validate the complete feature set after conversion, including zero-scale style groups and the single-sided mirror pane.
 
 Primary reference: [Epic glTF support](https://dev.epicgames.com/documentation/en-us/unreal-engine/gltf-file-format-support-in-unreal-engine).
+
+### Opening windows
+
+Seven independent window fractions are now available. Preserve the slider hierarchy and apply parent-local translations from saved rests; see [WINDOWS.md](../WINDOWS.md) and the renderer-neutral Kotlin reference.

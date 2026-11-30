@@ -13,3 +13,7 @@ Use a scene-preserving glTF importer compatible with the project's Unity version
 This guide is not a supplied Unity package or tested C# adapter. Native model animation clips are not required; ordinary transforms drive the model.
 
 Primary reference: [Unity glTFast runtime import](https://docs.unity3d.com/Packages/com.unity.cloud.gltfast@6.0/manual/ImportRuntime.html). Use documentation matching the package actually selected by the project.
+
+### Opening windows
+
+Seven independent window fractions are now available. Preserve the slider hierarchy and apply parent-local translations from saved rests; see [WINDOWS.md](../WINDOWS.md) and the renderer-neutral Kotlin reference.

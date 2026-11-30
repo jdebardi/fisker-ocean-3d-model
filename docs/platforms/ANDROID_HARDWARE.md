@@ -48,3 +48,7 @@ Use the app's lifecycle to stop or reduce rendering when hidden. Avoid a full-di
 - [Orange Pi 5 Pro manufacturer manual](https://orangepi.net/wp-content/uploads/2024/05/OrangePi_5_Pro_RK3588S_User-Manual_v1.1.pdf)
 - [Radxa ROCK 5C introduction and specifications](https://docs.radxa.com/en/rock5/rock5c/getting-started/introduction)
 - [Filament rendering engine and Android support](https://github.com/google/filament)
+
+### Opening windows
+
+Seven independent window fractions are now available. Preserve the slider hierarchy and apply parent-local translations from saved rests; see [WINDOWS.md](../WINDOWS.md) and the renderer-neutral Kotlin reference.

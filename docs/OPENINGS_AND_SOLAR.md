@@ -120,6 +120,10 @@ Use `OpeningState(handlesExtended = 0f)` for locked/retracted and `1f` for unloc
 This model has a continuous three-seat rear bench with three headrests. Front bumper indicators and lower rear signals/reversing lights are material regions of the fixed body skin in `Body_Main`, outside the opening hatch. Their empty legacy-name markers are not renderable lenses. Bind the named materials across the model.
 
 
-## Fixed glass and framed doors — release 3.0.0
+## Fixed windscreen, lowering panes and framed doors
 
-`Glass_Windscreen` and `Glass_Quarter_L/R` stay under `VehicleYaw`. They do not follow door hinges. `Frame_Door_FL/FR/RL/RR` carry complete dark window frames and follow their corresponding door hinges automatically. Do not recolour those frames with paint. Rear handles are farther forward; no controller changes are needed. See section 6 of `INTEGRATION.md`.
+`Glass_Windscreen` stays under `VehicleYaw`. `Glass_Quarter_L/R` have independent body-mounted lowering sliders. None follows a door hinge. `Frame_Door_FL/FR/RL/RR` carry complete dark window frames and follow their corresponding door hinges automatically. Do not recolour those frames with paint. Rear handles are farther forward; no controller changes are needed. See section 6 of `INTEGRATION.md`.
+
+## Window extension
+
+See [WINDOWS.md](WINDOWS.md) for the seven independent window sliders, ownership and rest-relative motion. The windscreen stays fixed. The rear quarter panes no longer have a direct VehicleYaw parent: each is under its own body-mounted slider. Door sashes remain on the door hinges. Hatch glass follows its hatch through a separate lowering slider. The new controls are additive to contract 2.0; existing door, roof, handle, solar, wheel and lighting bindings remain unchanged.

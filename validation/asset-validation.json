@@ -1,12 +1,12 @@
 {
-  "release": "3.0.0",
+  "release": "3.1.0",
   "reports": {
     "ocean.glb": {
-      "bytes": 4970384,
+      "bytes": 5203228,
       "uri": "ocean.glb",
       "mimeType": "model/gltf-binary",
       "validatorVersion": "2.0.0-dev.3.10",
-      "validatedAt": "2026-11-25T15:51:23.273Z",
+      "validatedAt": "2026-11-30T21:12:03.238Z",
       "issues": {
         "numErrors": 0,
         "numWarnings": 0,
@@ -65,36 +65,6 @@
             "code": "UNUSED_OBJECT",
             "message": "This object may be unused.",
             "severity": 2,
-            "pointer": "/meshes/74/primitives/0/attributes/TEXCOORD_0"
-          },
-          {
-            "code": "UNUSED_OBJECT",
-            "message": "This object may be unused.",
-            "severity": 2,
-            "pointer": "/meshes/75/primitives/0/attributes/TEXCOORD_0"
-          },
-          {
-            "code": "UNUSED_OBJECT",
-            "message": "This object may be unused.",
-            "severity": 2,
-            "pointer": "/meshes/76/primitives/0/attributes/TEXCOORD_0"
-          },
-          {
-            "code": "UNUSED_OBJECT",
-            "message": "This object may be unused.",
-            "severity": 2,
-            "pointer": "/meshes/77/primitives/0/attributes/TEXCOORD_0"
-          },
-          {
-            "code": "UNUSED_OBJECT",
-            "message": "This object may be unused.",
-            "severity": 2,
-            "pointer": "/meshes/78/primitives/0/attributes/TEXCOORD_0"
-          },
-          {
-            "code": "UNUSED_OBJECT",
-            "message": "This object may be unused.",
-            "severity": 2,
             "pointer": "/meshes/79/primitives/0/attributes/TEXCOORD_0"
           },
           {
@@ -143,6 +113,36 @@
             "code": "UNUSED_OBJECT",
             "message": "This object may be unused.",
             "severity": 2,
+            "pointer": "/meshes/87/primitives/0/attributes/TEXCOORD_0"
+          },
+          {
+            "code": "UNUSED_OBJECT",
+            "message": "This object may be unused.",
+            "severity": 2,
+            "pointer": "/meshes/88/primitives/0/attributes/TEXCOORD_0"
+          },
+          {
+            "code": "UNUSED_OBJECT",
+            "message": "This object may be unused.",
+            "severity": 2,
+            "pointer": "/meshes/89/primitives/0/attributes/TEXCOORD_0"
+          },
+          {
+            "code": "UNUSED_OBJECT",
+            "message": "This object may be unused.",
+            "severity": 2,
+            "pointer": "/meshes/90/primitives/0/attributes/TEXCOORD_0"
+          },
+          {
+            "code": "UNUSED_OBJECT",
+            "message": "This object may be unused.",
+            "severity": 2,
+            "pointer": "/meshes/91/primitives/0/attributes/TEXCOORD_0"
+          },
+          {
+            "code": "UNUSED_OBJECT",
+            "message": "This object may be unused.",
+            "severity": 2,
             "pointer": "/accessors/9"
           },
           {
@@ -172,7 +172,8 @@
         "extensionsUsed": [
           "KHR_lights_punctual",
           "KHR_materials_clearcoat",
-          "KHR_materials_specular"
+          "KHR_materials_specular",
+          "KHR_materials_unlit"
         ],
         "extensionsRequired": [
           "KHR_lights_punctual"
@@ -182,7 +183,7 @@
             "pointer": "/buffers/0",
             "mimeType": "application/gltf-buffer",
             "storage": "glb",
-            "byteLength": 4838568
+            "byteLength": 5064716
           },
           {
             "pointer": "/images/0",
@@ -200,24 +201,24 @@
         ],
         "animationCount": 0,
         "materialCount": 36,
-        "hasMorphTargets": false,
+        "hasMorphTargets": true,
         "hasSkins": false,
         "hasTextures": true,
         "hasDefaultScene": true,
-        "drawCallCount": 155,
-        "totalVertexCount": 146464,
-        "totalTriangleCount": 222068,
+        "drawCallCount": 151,
+        "totalVertexCount": 150001,
+        "totalTriangleCount": 228657,
         "maxUVs": 1,
         "maxInfluences": 0,
         "maxAttributes": 3
       }
     },
     "ocean-lite.glb": {
-      "bytes": 3906544,
+      "bytes": 4136356,
       "uri": "ocean-lite.glb",
       "mimeType": "model/gltf-binary",
       "validatorVersion": "2.0.0-dev.3.10",
-      "validatedAt": "2026-11-25T15:51:23.344Z",
+      "validatedAt": "2026-11-30T21:12:03.316Z",
       "issues": {
         "numErrors": 0,
         "numWarnings": 0,
@@ -276,36 +277,6 @@
             "code": "UNUSED_OBJECT",
             "message": "This object may be unused.",
             "severity": 2,
-            "pointer": "/meshes/74/primitives/0/attributes/TEXCOORD_0"
-          },
-          {
-            "code": "UNUSED_OBJECT",
-            "message": "This object may be unused.",
-            "severity": 2,
-            "pointer": "/meshes/75/primitives/0/attributes/TEXCOORD_0"
-          },
-          {
-            "code": "UNUSED_OBJECT",
-            "message": "This object may be unused.",
-            "severity": 2,
-            "pointer": "/meshes/76/primitives/0/attributes/TEXCOORD_0"
-          },
-          {
-            "code": "UNUSED_OBJECT",
-            "message": "This object may be unused.",
-            "severity": 2,
-            "pointer": "/meshes/77/primitives/0/attributes/TEXCOORD_0"
-          },
-          {
-            "code": "UNUSED_OBJECT",
-            "message": "This object may be unused.",
-            "severity": 2,
-            "pointer": "/meshes/78/primitives/0/attributes/TEXCOORD_0"
-          },
-          {
-            "code": "UNUSED_OBJECT",
-            "message": "This object may be unused.",
-            "severity": 2,
             "pointer": "/meshes/79/primitives/0/attributes/TEXCOORD_0"
           },
           {
@@ -354,6 +325,36 @@
             "code": "UNUSED_OBJECT",
             "message": "This object may be unused.",
             "severity": 2,
+            "pointer": "/meshes/87/primitives/0/attributes/TEXCOORD_0"
+          },
+          {
+            "code": "UNUSED_OBJECT",
+            "message": "This object may be unused.",
+            "severity": 2,
+            "pointer": "/meshes/88/primitives/0/attributes/TEXCOORD_0"
+          },
+          {
+            "code": "UNUSED_OBJECT",
+            "message": "This object may be unused.",
+            "severity": 2,
+            "pointer": "/meshes/89/primitives/0/attributes/TEXCOORD_0"
+          },
+          {
+            "code": "UNUSED_OBJECT",
+            "message": "This object may be unused.",
+            "severity": 2,
+            "pointer": "/meshes/90/primitives/0/attributes/TEXCOORD_0"
+          },
+          {
+            "code": "UNUSED_OBJECT",
+            "message": "This object may be unused.",
+            "severity": 2,
+            "pointer": "/meshes/91/primitives/0/attributes/TEXCOORD_0"
+          },
+          {
+            "code": "UNUSED_OBJECT",
+            "message": "This object may be unused.",
+            "severity": 2,
             "pointer": "/accessors/9"
           },
           {
@@ -383,7 +384,8 @@
         "extensionsUsed": [
           "KHR_lights_punctual",
           "KHR_materials_clearcoat",
-          "KHR_materials_specular"
+          "KHR_materials_specular",
+          "KHR_materials_unlit"
         ],
         "extensionsRequired": [
           "KHR_lights_punctual"
@@ -393,7 +395,7 @@
             "pointer": "/buffers/0",
             "mimeType": "application/gltf-buffer",
             "storage": "glb",
-            "byteLength": 3774744
+            "byteLength": 3997856
           },
           {
             "pointer": "/images/0",
@@ -411,13 +413,13 @@
         ],
         "animationCount": 0,
         "materialCount": 36,
-        "hasMorphTargets": false,
+        "hasMorphTargets": true,
         "hasSkins": false,
         "hasTextures": true,
         "hasDefaultScene": true,
-        "drawCallCount": 155,
-        "totalVertexCount": 116255,
-        "totalTriangleCount": 165600,
+        "drawCallCount": 151,
+        "totalVertexCount": 119701,
+        "totalTriangleCount": 172047,
         "maxUVs": 1,
         "maxInfluences": 0,
         "maxAttributes": 3

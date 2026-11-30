@@ -12,3 +12,7 @@ Read [the common integration contract](../INTEGRATION.md) and [state mapping](..
 - [Qt Quick 3D](QT.md): GLB loading, version-dependent name access and embedded profiling.
 
 The browser viewer runs as supplied. The Kotlin controllers are renderer-independent logic references. Other guides describe implementation work; this release does not contain production-ready adapters or claim device validation for those platforms.
+
+### Opening windows
+
+Seven independent window fractions are now available. Preserve the slider hierarchy and apply parent-local translations from saved rests; see [WINDOWS.md](../WINDOWS.md) and the renderer-neutral Kotlin reference.

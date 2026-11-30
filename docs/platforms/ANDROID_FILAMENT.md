@@ -63,3 +63,7 @@ Each side shares `Mat_Indicator_L` or `Mat_Indicator_R` across the rear bumper, 
 ## Contract 2.0
 
 Bind the additional pivots using ../OPENINGS_AND_SOLAR.md. Implement OpeningSceneSink alongside TwinSceneSink. Assign the same gradient Texture and sampler to all instances of Mat_SolarCells and Mat_SolarPower, preserving their factors and TEXCOORD_0. A procedural gradient requires a custom material; changing baseColorFactor alone cannot express a spatial gradient. Retain one full-roof UV domain rather than deriving separate coordinates for each panel.
+
+### Opening windows
+
+Seven independent window fractions are now available. Preserve the slider hierarchy and apply parent-local translations from saved rests; see [WINDOWS.md](../WINDOWS.md) and the renderer-neutral Kotlin reference.

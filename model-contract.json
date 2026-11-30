@@ -442,7 +442,7 @@
         0.985
       ]
     ],
-    "fixed_quarter_glass_nodes": [
+    "body_mounted_quarter_glass_nodes": [
       "Glass_Quarter_L",
       "Glass_Quarter_R"
     ],
@@ -610,7 +610,127 @@
     "limits": "Door/hatch angles and roof travel are illustrative visual limits, not OEM actuator calibration.",
     "state_only": "Show received opening states; no vehicle actuator commands are implemented."
   },
-  "asset_revision": "3.0.0",
+  "windows": {
+    "input": "normalised 0..1; 0 closed, 1 fully lowered",
+    "panes": {
+      "Tailgate": {
+        "node": "Slide_Window_Tailgate",
+        "glass_node": "Glass_Tailgate",
+        "parent": "Hinge_Tailgate",
+        "translation_open": [
+          0.0,
+          -0.3150984048843384,
+          -0.05379728972911835
+        ],
+        "input": "normalised 0..1; 0 closed, 1 fully lowered",
+        "motion": "Translate from imported local rest; retain parent door/body/hatch transform.",
+        "morph_target": "Window_Stow",
+        "morph_weight": "same normalised fraction as translation; 0 closed, 1 fully retracted",
+        "geometry_motion": "Only visible glazing is represented. Structured pane columns retract to their lower seal; concealed glass has no rendered area, preventing body/lining intersections throughout travel."
+      },
+      "FL": {
+        "node": "Slide_Window_FL",
+        "glass_node": "Glass_Window_FL",
+        "parent": "Hinge_Door_FL",
+        "translation_open": [
+          0.007685326971113682,
+          -0.4380636215209961,
+          -0.0
+        ],
+        "input": "normalised 0..1; 0 closed, 1 fully lowered",
+        "motion": "Translate from imported local rest; retain parent door/body/hatch transform.",
+        "morph_target": "Window_Stow",
+        "morph_weight": "same normalised fraction as translation; 0 closed, 1 fully retracted",
+        "geometry_motion": "Only visible glazing is represented. Structured pane columns retract to their lower seal; concealed glass has no rendered area, preventing body/lining intersections throughout travel."
+      },
+      "RL": {
+        "node": "Slide_Window_RL",
+        "glass_node": "Glass_Window_RL",
+        "parent": "Hinge_Door_RL",
+        "translation_open": [
+          0.007685326971113682,
+          -0.39195168018341064,
+          -0.0
+        ],
+        "input": "normalised 0..1; 0 closed, 1 fully lowered",
+        "motion": "Translate from imported local rest; retain parent door/body/hatch transform.",
+        "morph_target": "Window_Stow",
+        "morph_weight": "same normalised fraction as translation; 0 closed, 1 fully retracted",
+        "geometry_motion": "Only visible glazing is represented. Structured pane columns retract to their lower seal; concealed glass has no rendered area, preventing body/lining intersections throughout travel."
+      },
+      "FR": {
+        "node": "Slide_Window_FR",
+        "glass_node": "Glass_Window_FR",
+        "parent": "Hinge_Door_FR",
+        "translation_open": [
+          -0.007685326971113682,
+          -0.4380636215209961,
+          -0.0
+        ],
+        "input": "normalised 0..1; 0 closed, 1 fully lowered",
+        "motion": "Translate from imported local rest; retain parent door/body/hatch transform.",
+        "morph_target": "Window_Stow",
+        "morph_weight": "same normalised fraction as translation; 0 closed, 1 fully retracted",
+        "geometry_motion": "Only visible glazing is represented. Structured pane columns retract to their lower seal; concealed glass has no rendered area, preventing body/lining intersections throughout travel."
+      },
+      "RR": {
+        "node": "Slide_Window_RR",
+        "glass_node": "Glass_Window_RR",
+        "parent": "Hinge_Door_RR",
+        "translation_open": [
+          -0.007685326971113682,
+          -0.39195168018341064,
+          -0.0
+        ],
+        "input": "normalised 0..1; 0 closed, 1 fully lowered",
+        "motion": "Translate from imported local rest; retain parent door/body/hatch transform.",
+        "morph_target": "Window_Stow",
+        "morph_weight": "same normalised fraction as translation; 0 closed, 1 fully retracted",
+        "geometry_motion": "Only visible glazing is represented. Structured pane columns retract to their lower seal; concealed glass has no rendered area, preventing body/lining intersections throughout travel."
+      },
+      "Quarter_L": {
+        "node": "Slide_Window_Quarter_L",
+        "glass_node": "Glass_Quarter_L",
+        "parent": "VehicleYaw",
+        "translation_open": [
+          0.007685326971113682,
+          -0.2228744775056839,
+          -0.0
+        ],
+        "input": "normalised 0..1; 0 closed, 1 fully lowered",
+        "motion": "Translate from imported local rest; retain parent door/body/hatch transform.",
+        "morph_target": "Window_Stow",
+        "morph_weight": "same normalised fraction as translation; 0 closed, 1 fully retracted",
+        "geometry_motion": "Only visible glazing is represented. Structured pane columns retract to their lower seal; concealed glass has no rendered area, preventing body/lining intersections throughout travel."
+      },
+      "Quarter_R": {
+        "node": "Slide_Window_Quarter_R",
+        "glass_node": "Glass_Quarter_R",
+        "parent": "VehicleYaw",
+        "translation_open": [
+          -0.007685326971113682,
+          -0.2228744775056839,
+          -0.0
+        ],
+        "input": "normalised 0..1; 0 closed, 1 fully lowered",
+        "motion": "Translate from imported local rest; retain parent door/body/hatch transform.",
+        "morph_target": "Window_Stow",
+        "morph_weight": "same normalised fraction as translation; 0 closed, 1 fully retracted",
+        "geometry_motion": "Only visible glazing is represented. Structured pane columns retract to their lower seal; concealed glass has no rendered area, preventing body/lining intersections throughout travel."
+      }
+    },
+    "california_mode": [
+      "FL",
+      "FR",
+      "RL",
+      "RR",
+      "Quarter_L",
+      "Quarter_R",
+      "Tailgate"
+    ],
+    "note": "Seven visual sliding panes plus the existing sunroof. Keep doggy panes body-mounted, hatch glass hatch-mounted, and all door sashes fixed to their doors. Travel is illustrative, not OEM calibration."
+  },
+  "asset_revision": "3.1.0",
   "wheel_options_file": "wheel-options.json",
   "paint_presets_file": "paint-presets.json",
   "default_paint": "silver-lining",

@@ -1,14 +1,14 @@
 # Fisker Ocean 3D Model
 
-**v3.0.0**
+**v3.1.0**
 
 A controllable Fisker Ocean model for dashboards, apps, websites and real-time 3D projects. It includes standard and lightweight GLB files, an editable Blender scene, a ready-to-open interactive viewer and integration notes for developers and their choice of LLM.
 
-Watch the 30-second showcase below for the doors, retracting handles, wheels, lighting and solar roof. It is one continuous shot without labels, ending in Great White.
+[Watch the 30-second showcase for the windows, doors, retracting handles, wheels, lighting and solar roof. It is one continuous shot without labels, ending in Great White.
 
-https://github.com/user-attachments/assets/8878ad9c-539e-402b-b490-1f1dcf591a09
+[![Watch the v3.1.0 showcase](media/showcase.jpg)](https://ocean-digital-twin-preview-jdb.zhamp-7133.chatgpt.site/showcase.html)
 
-[Download the showcase MP4](https://github.com/jdebardi/fisker-ocean-3d-model/releases/download/v3.0.0/showcase.mp4).
+[Watch in your browser](https://ocean-digital-twin-preview-jdb.zhamp-7133.chatgpt.site/showcase.html) · [Download MP4](https://github.com/jdebardi/fisker-ocean-3d-model/releases/download/v3.1.0/showcase.mp4) · [Interactive preview](https://ocean-digital-twin-preview-jdb.zhamp-7133.chatgpt.site/)
 
 ## Try the preview
 
@@ -45,7 +45,7 @@ These capabilities are present in the model's named geometry, materials and pivo
 | Rear lighting | Independent tail lamps, brighter brake lamps including the spoiler centre light, and lower-bumper reversing lamps |
 | Indicators | Left/right or synchronised hazards across the front bumper, forward mirror casings, D-pillar See Me signals and rear bumper |
 | Doors and handles | Four independent opening doors with complete black window frames; all four handles slide out/retract; front mirrors follow their doors |
-| Fixed glazing | Windscreen and third side quarter panes remain fixed when doors open |
+| Glazing | Fixed windscreen; seven independently lowering panes. Rear quarter panes stay with the body when doors open |
 | Rear hatch | Opening hatch carrying its rear glass, branding, inner taillight portions, spoiler and centre brake light |
 | Sunroof | Front section lifts and slides above the fixed rear roof section |
 | Solar roof | Two moving/fixed sections share one closed-roof UV atlas and texture so a continuous power-colour gradient can span both |
@@ -62,6 +62,7 @@ These are viewer conveniences, separate from the model itself:
 - Paint swatches, custom colour input and all six wheel selections.
 - Independent front/tail/high/brake/indicator/reverse controls, All lights and Lights off.
 - An unlocked/handle toggle, individual opening sliders, Open all and Close all.
+- Seven window-position sliders, Lower all windows, Close windows and California Mode (windows plus roof).
 - Solar intensity and gradient-colour controls.
 - Car-angle, front-wheel steering and speed sliders; a simulated driving demo.
 - Switchable bloom and headlight spill, standard/lightweight selection, GLB download links and local-file loading.
@@ -93,9 +94,9 @@ For an LLM-assisted integration, give the assistant this entire folder and your 
 | `models/` | Standard/lite GLBs and editable `.blend` source |
 | `model-contract.json` | Names, axes, pivots, lighting and presentation contract |
 | `wheel-options.json`, `paint-presets.json` | Wheel IDs and colour/material presets |
-| `runtime/kotlin/` | Renderer-independent driving/lighting and opening/handle controllers |
+| `runtime/kotlin/` | Renderer-independent driving/lighting and opening/handle and window controllers |
 | `docs/` | Shared integration contract, platform guidance and references |
-| `media/` | MP4 showcase and poster |
+| `media/` | MP4 showcase, poster and a standalone video player |
 | `scripts/`, `tests/`, `validation/` | Build/check tooling, Kotlin smoke tests and recorded asset evidence |
 | `LICENSE.md`, `ATTRIBUTION.md`, `LICENSES/` | Licence scopes, credits and full licence texts |
 
@@ -112,7 +113,7 @@ npm run validate
 
 `build` regenerates `preview/app.js`. `test` checks release metadata and required model bindings. `validate` runs the Khronos glTF validator and records its report. See [tests/README.md](tests/README.md) for the optional Kotlin logic checks and [docs/VALIDATION.md](docs/VALIDATION.md) for the verification limits.
 
-Release **v3.0.0** uses runtime contract/schema **2.0**. These are different version numbers: the public release is new, while the existing runtime bindings remain compatible. The earlier 2.x development packages are not public GitHub releases. See [CHANGELOG.md](CHANGELOG.md).
+Release **v3.1.0** uses runtime contract/schema **2.0**. These are different version numbers: the package adds a window capability while the existing runtime bindings remain compatible. The earlier 2.x development packages are not public GitHub releases. See [CHANGELOG.md](CHANGELOG.md).
 
 ## Licence and credits
 
@@ -120,6 +121,10 @@ Model assets, model data, media and project prose: **CC BY 4.0**. Project softwa
 
 Based on **Fisker Ocean (low-poly)** by **LagzDesign**, [original model](https://sketchfab.com/3d-models/fisker-ocean-low-poly-f506bfe876864c04b68bdfc59070739a), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). This is an unofficial, modified visual interpretation, not manufacturer CAD. Target-device performance and factory dimensional accuracy are not certified.
 
-## Publishing a version
+## Opening windows (v3.1.0)
 
-The release workflow runs when VERSION changes on main, or when manually dispatched on main. It validates the committed assets, rebuilds/checks the viewer, packages the exact commit and publishes the matching v-prefixed GitHub release with the ZIP, showcase MP4, both GLBs and checksums. Set the intended version and update RELEASE_NOTES.md before merging a release change. Existing releases are left unchanged. The workflow uses GitHub’s repository-scoped token; no personal token is required.
+All four door panes, both rear quarter “doggy” panes and the hatch glass can lower independently. Their frames remain in place; the quarter panes stay with the body and the hatch glass stays with the hatch. The windscreen is fixed. The windscreen and hatch glass now have smooth surfaces and straight borders, with black framing enclosing the hatch pane at both sides.
+
+The preview has seven position sliders, **Lower all windows**, **Close windows** and **California Mode** (all seven panes plus the sunroof). These are simulated controls, separate from model geometry. Read [window integration](docs/WINDOWS.md) and use [VehicleWindowController](runtime/kotlin/VehicleWindowController.kt) or equivalent bindings from `model-contract.json`. No vehicle actuator commands are supplied.
+
+The bundled 30-second MP4 demonstrates the updated opening windows as well as the other model capabilities.

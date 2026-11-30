@@ -1,6 +1,16 @@
+# v3.1.0 — opening windows
+
+- Added seven independent lowering panes and parent-local window bindings.
+- Added standard glTF Window_Stow morph guides that retract exposed glazing into its seals without hidden glass crossing the body or cabin at intermediate positions.
+- Preserved door sashes, body-mounted doggy windows and hatch ownership.
+- Added even, reflection-free glass shading to remove dark upper-edge streaks.
+- Rebuilt smooth, straight-bordered windscreen and rear hatch glazing with black rear side framing.
+- Added preview window sliders and California Mode, Kotlin controller, integration instructions and geometry checks.
+- Re-recorded the continuous 30-second showcase with opening and closing windows; preserved the handle close-up and Great White ending.
+
 # Changelog
 
-## v3.0.0 — first public release
+## v3.1.0 — first public release (prepared, not yet published)
 
 - Standard and lightweight controllable GLBs plus editable Blender source.
 - Recolourable body, six wheel presets, yaw, steering and wheel roll.
@@ -12,4 +22,4 @@
 - Explicit CC BY 4.0 asset/documentation and MIT software licence scopes, original-creator attribution and complete licence texts.
 - Release metadata 3.0.0; runtime schema remains 2.0. Geometry is based on the completed internal 2.3.3 development asset.
 
-Earlier 2.x packages were internal development deliverables. The first public tag is v3.0.0.
+Earlier 2.x packages were internal development deliverables. No GitHub release or tag has been created as part of this preparation.
